@@ -1,0 +1,6 @@
+*.aliases
+*.lvlps
+*.log
+*.txt
+*.csv
+/builds/
